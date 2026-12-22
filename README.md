@@ -2,8 +2,6 @@
 
 A Kotlin library that says in plain words what a Solana transaction does, before the user signs it. English and French. For Android apps (with a ready-made Compose sheet) and for plain Kotlin/JVM.
 
-**Not released yet.** The install lines below will work once version 0.1.0 is out.
-
 Real output, for two sample transactions:
 
 ```
@@ -312,7 +310,7 @@ At each release, check these against their official sources:
 - `KnownTokens` and `KnownPrograms` in `core/…/guard/`.
 
 Then:
-- remove the "Not released yet" line, **before** tagging;
+- write the new version in the install lines above, **before** tagging;
 - tag with the version written in `gradle.properties`, with no `v`;
 - after the first JitPack build, check the versions inside the served `.pom` and `.module`.
 
