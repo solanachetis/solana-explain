@@ -1,0 +1,5 @@
+# Read by https://jitpack.io when someone asks for a version: it builds and publishes the library modules only.
+jdk:
+  - openjdk21
+install:
+  - ./gradlew :core:publishToMavenLocal :simulation:publishToMavenLocal :compose:publishToMavenLocal

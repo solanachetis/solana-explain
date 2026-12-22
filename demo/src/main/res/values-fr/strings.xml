@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Démo solana-explain (devnet)</string>
+    <string name="first_line">Démo sur devnet : aucun argent réel</string>
+    <string name="intro">Regarde ce que la bibliothèque solana-explain dit d’une transaction avant que tu la signes.</string>
+
+    <string name="wallet_title">Avec ton wallet</string>
+    <string name="wallet_note">Règle ton wallet sur devnet. Il te faut des SOL de devnet, gratuits : https://faucet.solana.com</string>
+    <string name="connect">Connecter le wallet</string>
+    <string name="connected">Connecté : %1$s</string>
+    <string name="not_connected">Non connecté</string>
+    <string name="send_to_self">M’envoyer 0,001 SOL à moi-même</string>
+
+    <string name="examples_title">Exemples, sans vrai compte</string>
+    <string name="examples_note">Comptes inventés : personne ne peut signer ces exemples. « Continuer » ouvre ton wallet, qui peut demander à se connecter. Rien ne peut être signé ni envoyé. Les lignes « échouerait » sont normales : ces comptes n’ont pas d’argent.</string>
+    <string name="example_send">Exemple : un envoi simple</string>
+    <string name="example_unlimited">Exemple : autorisation illimitée</string>
+    <string name="example_unknown">Exemple : programme inconnu</string>
+    <string name="example_squads">Exemple : proposition Squads</string>
+    <string name="example_many">Exemple : beaucoup de lignes, long texte</string>
+
+    <string name="server_title">Serveur utilisé pour l’explication</string>
+    <string name="server_note">Change seulement la simulation du panneau. L’envoi à toi-même utilise toujours devnet, même avec « Aucun serveur ».</string>
+    <string name="server_devnet">Serveur devnet</string>
+    <string name="server_none">Aucun serveur (lecture seule)</string>
+    <string name="server_never_answers">Un serveur qui ne répond jamais</string>
+    <string name="server_refuses">Un serveur qui refuse tout de suite</string>
+
+    <string name="connecting">En attente du wallet…</string>
+    <string name="connect_done">Wallet connecté.</string>
+    <string name="connect_failed">Le wallet ne s’est pas connecté. Vérifie qu’il accepte devnet et qu’il est réglé dessus, puis réessaie.</string>
+    <string name="asking_blockhash">Préparation de la transaction avec devnet…</string>
+    <string name="blockhash_failed">Devnet n’a pas donné de réponse utilisable. Réessaie dans un instant. Rien n’a été signé ni envoyé.</string>
+    <string name="reviewing">En attente de ton choix, puis du wallet…</string>
+    <string name="screen_recreated">L’écran a été reconstruit. Rien n’a été signé ni envoyé. Réessaie.</string>
+
+    <string name="copy_signature">Copier la signature</string>
+    <string name="outcome_sent">Envoyée (%1$s). Attente de la confirmation, jusqu’à 60 secondes…</string>
+    <string name="outcome_confirmed">Réussi : la transaction %1$s est confirmée sur devnet.</string>
+    <string name="outcome_failed_on_chain">La transaction %1$s a échoué sur devnet. Rien n’a été transféré. Les frais ont pu être prélevés.</string>
+    <string name="outcome_not_confirmed">La transaction %1$s n’est pas encore confirmée. Vérifie que ton wallet est réglé sur devnet. Cherche-la sur un explorateur devnet avant de renvoyer.</string>
+    <string name="outcome_cancelled">Annulé. Rien n’a été signé ni envoyé.</string>
+    <string name="outcome_declined">Le wallet n’a pas signé. Rien n’a été envoyé. Si tu n’as pas refusé, reconnecte-toi.</string>
+    <string name="outcome_no_wallet">Aucun wallet capable de répondre n’a été trouvé sur ce téléphone.</string>
+    <string name="outcome_mismatch">Rien n’a été signé. Si le wallet a utilisé un autre compte, reconnecte-toi. Si un autre de tes comptes paie ou signe aussi, cette appli ne peut pas envoyer la transaction.</string>
+    <string name="outcome_failed_not_sent">Un problème est survenu. Le wallet n’a jamais reçu la transaction. Tu peux réessayer.</string>
+    <string name="outcome_failed_maybe_sent">Un problème est survenu. La transaction a peut-être été envoyée quand même. Vérifie l’historique de ton wallet avant de réessayer.</string>
+    <string name="example_wallet_mismatch">C’est normal : l’exemple utilise une adresse inventée. Rien n’a été signé ni envoyé.</string>
+    <string name="example_declined">Le wallet ne s’est pas connecté : il n’a jamais reçu l’exemple. Rien n’a été signé ni envoyé.</string>
+</resources>

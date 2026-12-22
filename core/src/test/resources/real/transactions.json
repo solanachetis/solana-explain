@@ -1,0 +1,470 @@
+[
+  {
+    "name": "sol-send-legacy",
+    "what": "SOL send, legacy",
+    "network": "main",
+    "wallet": "7XZBBfKVCGFCfDmSQUhzrtAHVgFruRvUteT2awbJkuGC",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAIEYPntR94m5CkC33g/RcenC2z/TUJg5b3o/rWfo3Ud3cltjJmXAGIIcYowjtvrUmrHgwv9EA3RBBQkOsX4aRG29gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIDAAUCmlsAAAICAAEMAgAAAIDw+gIAAAAA",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.05 SOL to 8Ndn…di61.",
+        "fr": "Envoie 0,05 SOL à 8Ndn…di61."
+      }
+    ]
+  },
+  {
+    "name": "sol-send-v1",
+    "what": "SOL send, v1",
+    "network": "main",
+    "wallet": "4vo54o4qgzDFXp1A6gZyDrVbsUN1UeNvBGVm6AF6yYLn",
+    "transaction": "gQEAAgwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEEOlrvbo7M0fnBgDNan8TQFbICtDgeD28bBFC8XJo3sWc8pseNd0B+k1BqKxi1n9TB9snXMfE360/MlzedpBS9cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAj4+h5xKMu7DZwjO/1xP6qDJttYiNr5nt2YQUOp4BFruWAAAAAAQAAAIDDAAAAQMCAAAAnCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.000010396 SOL to 55kx…bef1.",
+        "fr": "Envoie 0,000010396 SOL à 55kx…bef1."
+      }
+    ]
+  },
+  {
+    "name": "token-transfer",
+    "what": "token Transfer (neither mint nor decimals named), legacy",
+    "network": "main",
+    "wallet": "C6bKK5rvjk7uCstoZTSuahoCK2JsiMsU5LnyVa4NTdZG",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAIFpN9C2leP2bIA/27+Q55BgXHNihdsfqHnanD3AN8+ld/INsFhG7m8V807iTJzeNggdpooA4kk6DlkUgz6Rax8GzAWg/sYRHPhWr57/0Gp8ssQU+24pngIa29BQN5CcdwpAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMABQJg6gAAAwAJA6CGAQAAAAAABAMCAQAJA2ABEgAAAAAA",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "transfer",
+        "en": "Sends 1180000 base units from 4EiU…QD2g to EUYx…CzhG.",
+        "fr": "Envoie 1180000 unités de base de 4EiU…QD2g à EUYx…CzhG."
+      }
+    ]
+  },
+  {
+    "name": "token-checked",
+    "what": "USDT TransferChecked, legacy",
+    "network": "main",
+    "wallet": "EKtzhb5pampDKnno3eZaM3GN2ToV2oBZkwkEs4W1kCH6",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAIFxf8s4yHAI2fzVWvGFxLj4sd+VpAePALBBrtk7Ah8pslQgJNV++qmK1fy9s43LwsqWiNM9msEnk2/Hsr+w9bvmHk4o771W2H3eeiRu60/yZXOqUuf2EFbW/pgY9tWXJdVzgEOYK/tsicXvWMZL1QUWj+WWjO7gtLHAp6yzh4ggmQG3fbh12Whk9nL4UbO63msHLSF7V9bN5E6jPWFfv8AqQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQQEAQMCAAoMZAAAAAAAAAAG",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "transfer.checked",
+        "en": "Sends 0.0001 USDT to 9ACR…bkFE.",
+        "fr": "Envoie 0,0001 USDT à 9ACR…bkFE."
+      }
+    ]
+  },
+  {
+    "name": "token-checked-memo",
+    "what": "USDC TransferChecked with a memo, v0, seen by the token owner who is not the fee payer",
+    "network": "main",
+    "wallet": "Exu8UDf2X68goPvfKa8bhR3c9JmCt2Fi1VHn2Pd2U7ki",
+    "transaction": "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAIBBAgT5BKfByDxhXQ5SlLSKWaE9T0qc0IMbTxc6dM1pcJGEs950RX/zMrP1W4c61ASQjz0B0dbRHXUD7fcaoHi4dOHAuzhGH+REzrWnGAyVCHUES08V3CsvSMzKCvtLAG/nUms+zlEUYcz34pZ5tvTkOOmgq7UCLWGIgR9StBm9bJ1EAMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAABt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKnG+nrzvtutOj1l82qryXQxsbvkwtL24OR8pgIDRS9dYQVKU1qZKSEGTSTocWDaOHx8NbXdvJK7geQfqEBBBUSNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAFAjB1AAAEAAkDAQAAAAAAAAAFBAIGAwEKDKoJAAAAAAAABgcAIGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBmb3IgdGhpcyB0AA==",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "transfer.checked",
+        "en": "Sends 0.002474 USDC to CeFJ…ooqh.",
+        "fr": "Envoie 0,002474 USDC à CeFJ…ooqh."
+      },
+      {
+        "level": "INFO",
+        "action": "memo",
+        "en": "Writes a public note on the blockchain: \"a sample note written for this t\".",
+        "fr": "Écrit une note publique sur la blockchain : « a sample note written for this t »."
+      }
+    ]
+  },
+  {
+    "name": "token2022-checked",
+    "what": "Token-2022 account creation for someone else, then TransferChecked, legacy",
+    "network": "main",
+    "wallet": "8VXLC42DuPiENwrj4ddJHsM32mmR5T2y4LNSaaFV5DtF",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAUIb1Bdyg8qVRFrkafXkivGKzBycxT8wk70a9WczfSlVixRNbBl9Kmr+bTrbh0jQAMaB/zf/D4tgTPY7gjxZHewuwg0UEaUpd3+NsvWTfGYcGp9pDEcqBtF3fw4Ct45H5BmAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAjKUAzHgHpAG5djQdW66tuPISRAmOom40SeFKITZN2KtOkRy8Bt2T0PPMZ8vBGrwB9nhrvON5JBSQQaHdZeyBjjJclj04kifG7PRApFI4NgwtaE5na/xCEBI572Nvp+FkG3fbh7nWP3hhCXbzkbM3athr8TYO5DSf+vfko2KGL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgYGAAIFBAMHAQEHBAEEAgAKDPwEAAAAAAAABg==",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for FFAK…4wCv, to hold unrecognized tokens (3NFk…3Qd7), unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour FFAK…4wCv, qui contiendra des jetons non reconnus (3NFk…3Qd7), sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "INFO",
+        "action": "transfer.checked",
+        "en": "Sends 0.001276 unrecognized tokens (3NFk…3Qd7) to Z2Xd…Uau3.",
+        "fr": "Envoie 0,001276 jetons non reconnus (3NFk…3Qd7) à Z2Xd…Uau3."
+      }
+    ]
+  },
+  {
+    "name": "ata-create",
+    "what": "token account creation (Token-2022), v0",
+    "network": "main",
+    "wallet": "2XGYUM5sSaehfGjRzhHC7aYtVKzjiSuEz3MaLTEPyjj8",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAFBxacr27kyQklKRmPM+mVARf+A9XamTOuii4nD3Lb5JWzu43kzaGKGzkpF/X48U+HfEVBsYiDt+03mkBbCEZK0LkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAABt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/xlwKq5N+x/lgqMz9iEv0fatLsDiF05cTybVXRst79nmYyXJY9OJInxuz0QKRSODYMLWhOZ2v8QhASOe9jb6fhZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAwAJAxAnAAAAAAAABgYAAQAFAgQBAQA=",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold unrecognized tokens (7rCa…a4VE), unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des jetons non reconnus (7rCa…a4VE), sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      }
+    ]
+  },
+  {
+    "name": "seed-account",
+    "what": "account created with a seed for a temporary wrapped SOL account, seen by the funder, legacy",
+    "network": "main",
+    "wallet": "335PzwZ2Gd1UnBwHZfED9hrbYKRg1v9fqSGXrChdhG37",
+    "transaction": "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgEECB4/gbOq2W8icaJ6CMxsdRO3kCIuNIp1ao1w3xldIQJW++4RvhmIJ+9uR+5jJP89Q+u5FYfCLKyyKdyvpbYH7mbQxmeV35zT6+p9kLswAqK/F/OlFPGGipMrkqkCbDkwMRWWNehiGGlAmjSILzkAtEf2IP8KfF5AcSX1bxWHoYS6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGm4hX/quBhPtof2NGGMA12sQ53BrrO1WYoPAAAAAAAQan1RcZLFxRIYzJTD1K8X9Y2u4Im6H9ROPb2YoAAAAABt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMEAwACAXIDAAAA++4RvhmIJ+9uR+5jJP89Q+u5FYfCLKyyKdyvpbYH7mYWAAAAAAAAAGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBuFIwAAAAAAKUAAAAAAAAABt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkHBAIFAQYBAQcDAgMBAQk=",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "sys.createAccount",
+        "en": "Takes 0.00918027 SOL out of your wallet and puts it into a new account F3yG…MLkg (program Token). This SOL only comes back if that account is set up in your wallet's name.",
+        "fr": "Sort 0,00918027 SOL de ton wallet et les place dans un nouveau compte F3yG…MLkg (programme Token). Ces SOL ne reviennent que si ce compte est mis au nom de ton wallet."
+      },
+      {
+        "level": "WARNING",
+        "action": "account.init.other",
+        "en": "Sets up the token account F3yG…MLkg in the name of HxRt…owzM, not yours: whatever is in it will be theirs to spend.",
+        "fr": "Met en place le compte de jetons F3yG…MLkg au nom de HxRt…owzM, pas au tien : cette adresse pourra dépenser ce qu'il contient."
+      }
+    ]
+  },
+  {
+    "name": "memo-send",
+    "what": "memo and SOL send, v0",
+    "network": "main",
+    "wallet": "P87vPuexTgTAs51sEa8oQDHztb5THQeHm65PVVd9yba",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQACBAWq0+BMZwC67wt3krm+5PnKrzSmugFV87EdFMr+Ywi1ZWGGM2qq7nUzBwftPBie7lTucTlsDqHAweKi9lzwicsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAVKU1qZKSEGTSTocWDaOHx8NbXdvJK7geQfqEBBBUSNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAwEALGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBmb3IgdGhpcyB0ZXN0LiBhIHNhbXBsAgIAAQwCAAAAQEIPAAAAAAAA",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "memo",
+        "en": "Writes a public note on the blockchain: \"a sample note written for this test. a sampl\".",
+        "fr": "Écrit une note publique sur la blockchain : « a sample note written for this test. a sampl »."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.001 SOL to 7pkR…753g.",
+        "fr": "Envoie 0,001 SOL à 7pkR…753g."
+      }
+    ]
+  },
+  {
+    "name": "approve-checked",
+    "what": "token account creation paid by another, unlimited ApproveChecked, memo, v0",
+    "network": "dev",
+    "wallet": "3SoEoQvrsRhq4nbJoqpUM9T3gVYab8kR48fisHhfaMko",
+    "transaction": "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAIBCAsv3qZs9KRpdRk6ItbNEbbHQtBn5/InvGIVvCFV/2d9mSRTLOwywnmERfEapdQlUpLhJ8pyyhl/BWOtl5FdlQtEh8Uhgj3E59sD+uqCQS0M4692hgwHGWBuJPgqB61fMekAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHtjFX9qZLlCFP+vncMLQPzf7WAebBbavjNkHLhDoXln8phK/e0ryUjvAKwMHrJ2XJiAn0cjpq5JSrWIy1jGxhqMlyWPTiSJ8bs9ECkUjg2DC1oTmdr/EIQEjnvY2+n4WQMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAABUpTWpkpIQZNJOhxYNo4fHw1td28kruB5B+oQEEFRI0Gp9UXGSxcUSGMyUw9SvF/WNruCJuh/UTj29mKAAAAAAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBgcAAgEFAwoJAAoEAgUEAQoN//////////8GCAAkYSBzYW1wbGUgbm90ZSB3cml0dGVuIGZvciB0aGlzIHRlc3QuBwAJAxAnAAAAAAAAAA==",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold unrecognized tokens (HKzM…ezz5). The SOL deposit it needs is paid by 4Ds5…x7ex and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des jetons non reconnus (HKzM…ezz5). La caution en SOL qu'il demande est payée par 4Ds5…x7ex et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "DANGER",
+        "action": "approve.unlimited",
+        "en": "Lets 9Jen…8Mca spend ALL your unrecognized tokens (HKzM…ezz5) in A8zP…gkyN, with no limit, without asking you again.",
+        "fr": "Permet à 9Jen…8Mca de dépenser TOUS tes jetons non reconnus (HKzM…ezz5) du compte A8zP…gkyN, sans limite, sans te redemander."
+      },
+      {
+        "level": "INFO",
+        "action": "memo",
+        "en": "Writes a public note on the blockchain: \"a sample note written for this test.\".",
+        "fr": "Écrit une note publique sur la blockchain : « a sample note written for this test. »."
+      }
+    ]
+  },
+  {
+    "name": "burn-close",
+    "what": "token Burn, then the account closed to another address, legacy",
+    "network": "main",
+    "wallet": "49PhGxH85NichFeN1rhyCxGsL5mE7EVxZ3SiAmAzeziN",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAEFLrleLfPNdEDIAK2xylz4zy685RBfTex8gJJjRWXERdt7+xBHTeUm+V+/Ihp9xgjvOZ162koJw83x9etCyA+Qso/DDoLqnAh3WzB2IR0Y80c3vy0+aBuAdVqJ+ptBgXZz5QpeGgtIdDmN573f1IJauuP6QWQXjtLFqxm1v20sAsQG3fbh7nWP3hhCXbzkbM3athr8TYO5DSf+vfko2KGL/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgQDAwIACQjkiQJ1IgAAAAQDAwEAAQk=",
+    "lines": [
+      {
+        "level": "WARNING",
+        "action": "burn",
+        "en": "Destroys 147991988708 base units from GR5X…pR5d. This cannot be undone.",
+        "fr": "Détruit 147991988708 unités de base de GR5X…pR5d. Impossible de revenir en arrière."
+      },
+      {
+        "level": "WARNING",
+        "action": "close.elsewhere",
+        "en": "Closes your token account GR5X…pR5d and sends its SOL to 9LyB…73hB.",
+        "fr": "Ferme ton compte de jetons GR5X…pR5d et envoie ses SOL à 9LyB…73hB."
+      }
+    ]
+  },
+  {
+    "name": "swap-jupiter",
+    "what": "swap through Jupiter, v0 with a lookup table",
+    "network": "main",
+    "wallet": "6VFUtw89b8pG2hWUaoSTsMtYWzauZBrwLdyzXn9Ha2Je",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAGCVGHEioLo8WDilF0ERqr4x+VuTRzXnPunVJr+YUIbJOLpgoy8kI0RlselkTwT+TvIBfK8p78JQ9LEh6ySjmpi1vE5lJ9tc/4Z3H2NaeDHcuIBwlT3zERK/CVH9EEom5BAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAEedVb8jHAbu50xW7OaBUH/bGy3qP0jlECsc2iVrwTjwbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpjJclj04kifG7PRApFI4NgwtaE5na/xCEBI572Nvp+FnfERTpwoX+MAZUNM4E70kmWTbA0E3gHIenYbo+dNEhpAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwQABQIV8gAABAAJA5JPDAAAAAAABwYAAQANAwYBAQMCAAEMAgAAADOrBCkAAAAABgEBAREFFw4AAQIFDwUIBRAAEhEKAQILCQYODQ8MIwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgMBAAABCQEhIZayaDW/XpflntzmVKIETdi1Oa/nPPhlP7cm4yWjEAQPFBMOBgQIFQ0WEg==",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold unrecognized tokens (an address from a lookup table), unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des jetons non reconnus (une adresse venant d'une table d'adresses), sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.688171827 SOL to CB9h…N2ZY.",
+        "fr": "Envoie 0,688171827 SOL à CB9h…N2ZY."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program.named",
+        "en": "Calls Jupiter v6 (JUP6…TaV4), which this app does not check in detail. Accounts it gets: 23, yours included. It could do anything with them.",
+        "fr": "Appelle Jupiter v6 (JUP6…TaV4), que cette app ne vérifie pas en détail. Comptes qu'il reçoit : 23, le tien compris. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "INFO",
+        "action": "close.back",
+        "en": "Closes your token account CB9h…N2ZY; its SOL comes back to you.",
+        "fr": "Ferme ton compte de jetons CB9h…N2ZY ; ses SOL te reviennent."
+      }
+    ]
+  },
+  {
+    "name": "stake",
+    "what": "stake account created, initialized and withdrawn, two SOL sends, v0",
+    "network": "main",
+    "wallet": "Eo9vY22TAJEZNxuGfhQz53bHva8YAtLYJgyiH7qcGeMx",
+    "transaction": "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAIABgvM+ryOH+YD3r67ncaLgzt/vViblrIlIWBgXfnXrYIE+6n6RAV6aTM9Jddp8qUtEP0ZcnCenDg8hoohBq8uPK2gafOJr43rJuXdnCYxKWmxajlvceCT+JRe2+diWs0O3x0cYqWyYtS4YHOcLAGqC94/Xp06Y/VxyduInnu/Ym5UJzymx413QH6TUGorGLWf1MH2ydcx8TfrT8yXN52kFL1wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAAah2BeRN1QqmDQ3vf4qerJVf1NcinhyK2ikncAAAAAABqfVFxjHdMkoVmOYaR1etoteuKObS21cc1VbIQAAAAAGp9UXGSxcUSGMyUw9SvF/WNruCJuh/UTj29mKAAAAAAan1RcZNYTQ/u2bs0MdEyBr5UQoG1e4VmzFN1/0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHBgAFAkRDAAAGAAkDzbwAAAAAAAAFAgABNAAAAADQ7HsaAAAAAMgAAAAAAAAABqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAAHAgEJdAAAAADM+ryOH+YD3r67ncaLgzt/vViblrIlIWBgXfnXrYIE+8z6vI4f5gPevrudxouDO3+9WJuWsiUhYGBd+detggT7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABwUBAwgKAAwEAAAA0Ox7GgAAAAAFAgAEDAIAAABADQMAAAAAAAUCAAIMAgAAAEANAwAAAAAAAA==",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "sys.createAccount",
+        "en": "Takes 0.444329168 SOL out of your wallet and puts it into a new account CSXE…cmXV (program Solana Stake). This SOL only comes back if that account is set up in your wallet's name.",
+        "fr": "Sort 0,444329168 SOL de ton wallet et les place dans un nouveau compte CSXE…cmXV (programme Solana Stake). Ces SOL ne reviennent que si ce compte est mis au nom de ton wallet."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program.named",
+        "en": "Calls Solana Stake (Stak…1111), which this app does not check in detail. Accounts it gets: 2. It could do anything with them.",
+        "fr": "Appelle Solana Stake (Stak…1111), que cette app ne vérifie pas en détail. Comptes qu'il reçoit : 2. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program.named",
+        "en": "Calls Solana Stake (Stak…1111), which this app does not check in detail. Accounts it gets: 5, yours included. It could do anything with them.",
+        "fr": "Appelle Solana Stake (Stak…1111), que cette app ne vérifie pas en détail. Comptes qu'il reçoit : 5, le tien compris. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.0002 SOL to 55kx…bef1.",
+        "fr": "Envoie 0,0002 SOL à 55kx…bef1."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.0002 SOL to 88bC…WYQ4.",
+        "fr": "Envoie 0,0002 SOL à 88bC…WYQ4."
+      }
+    ]
+  },
+  {
+    "name": "stake-deactivate",
+    "what": "durable nonce and stake deactivation, legacy",
+    "network": "dev",
+    "wallet": "4CHQowtFEwR8uZxjYMdFzkUiT7T2wG7NCqcxA5VX7Qgx",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAUIL3cBTiNkkws0vPG31pSHHHnw0W3zhLRnjQv1KOfyXhmEiq0xj0w3QxpcueedMEoEKvqVmfhKNoZDmMtqAvNk+Lysr3ermxXfiPdwKfPdBYmCydKK6Q2xIe8foqXomcCsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADBkZv5SEXMv/srbpyw5vnvIzlu8X3EmssQ5s6QAAAAAah2BeRN1QqmDQ3vf4qerJVf1NcinhyK2ikncAAAAAABqfVFxjHdMkoVmOYaR1etoteuKObS21cc1VbIQAAAAAGp9UXGSxWjuCKhF9z0peIzwNcMUWyGrNE2AYuqUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwMDAgcABAQAAAAFAwEGAAQFAAAABAAJAyBOAAAAAAAA",
+    "lines": [
+      {
+        "level": "WARNING",
+        "action": "sys.nonce.advance",
+        "en": "This transaction does not expire: it could be sent much later, even months from now.",
+        "fr": "Cette transaction n'expire pas : elle pourrait être envoyée bien plus tard, même dans plusieurs mois."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program.named",
+        "en": "Calls Solana Stake (Stak…1111), which this app does not check in detail. Accounts it gets: 3, yours included. It could do anything with them.",
+        "fr": "Appelle Solana Stake (Stak…1111), que cette app ne vérifie pas en détail. Comptes qu'il reçoit : 3, le tien compris. Il pourrait en faire n'importe quoi."
+      }
+    ]
+  },
+  {
+    "name": "squads-vault",
+    "what": "Squads vault transaction proposed (a program upgrade) and its proposal, v0",
+    "network": "main",
+    "wallet": "8D47zuEXT4Xf4dA1grZUdaTPApZLoEQenSRQ9yxonCfR",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQADB2sYToYvLnJw3wUw2FaTzcP9t+Vr/1zkJ6GkPEt4QsWIUc8UrCMvSm0Bd+QRKVDHwEfGcums13pQBZpqA+I659jCHhhwIkxe3tRqs1JHVI/k87s0/QwX4Ka+umYHJG0LOAySFOXpRUoOzP4udw7r5/3bsUurIzBVC6C3wocTcY1WAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAGgcTOR+IjaLixVV7Ih68JLvx++7Zso/Uvv2jUrJy3qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBAAFAoAaBgAEAAkDIKEHAAAAAAAFBQECAAAGnAQw+k6o0OLa0wAAFQEAAAEBBAhSA8P3QXPAjV/g8gYS1meYym5Nr7/dBS/GlJyI/fGxa5YZvpVKMe2E7EqWTmSVg7JFyLmKkqON2T73H08cU8KmxgvbPXR4e+M3kDN8bd7oZDyXyPyYP2dH7aTT9zyLEpO2PMkSWwKtccJpO8qCLCuh033CJtj5XdU5pyiSSU5OCmsYToYvLnJw3wUw2FaTzcP9t+Vr/1zkJ6GkPEt4QsWIAqj2kU6IobDiEBU+92OuKwDCuT0WwSTSwFN6EASAAAAGp9UXGSxcUSGMyUw9SvF/WNruCJuh/UTj29mKAAAAAAan1RcYx3TJKFZjmGkdXraLXrijm0ttXHNVWyEAAAAAAQUHAQIDBAYHAAQAAAAAAAAB9AAAAGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBmb3IgdGhpcyB0ZXN0LiBhIHNhbXBsZSBub3RlIHdyaXR0ZW4gZm9yIHRoaXMgdGVzdC4gYSBzYW1wbGUgbm90ZSB3cml0dGVuIGZvciB0aGlzIHRlc3QuIGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBmb3IgdGhpcyB0ZXN0LiBhIHNhbXBsZSBub3RlIHdyaXR0ZW4gZm9yIHRoaXMgdGVzdC4gYSBzYW1wbGUgbm90ZSB3cml0dGVuIGZvciB0aGlzIHRlc3QuIGEgc2FtcGxlIG5vdGUgd3JpdHRlbiAFBQEDAAAGEdw8SeAebE+fFwAAAAAAAAAAAA==",
+    "lines": [
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program",
+        "en": "If approved, the vault: Calls the program BPFL…1111, which this app cannot check. Accounts it gets: 7, the vault itself included. It could do anything with them.",
+        "fr": "Si elle est approuvée, le coffre : Appelle le programme BPFL…1111, que cette app ne sait pas lire. Comptes qu'il reçoit : 7, le coffre lui-même compris. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "INFO",
+        "action": "squads.proposal.create",
+        "en": "Opens a proposal for the members to vote on. The SOL deposit for it is paid by YOU.",
+        "fr": "Ouvre une proposition soumise au vote des membres. Le dépôt en SOL est payé par TOI."
+      }
+    ]
+  },
+  {
+    "name": "squads-config",
+    "what": "Squads configuration change proposed (a new member), its proposal and a yes vote, v0",
+    "network": "main",
+    "wallet": "EB2RBva5YeMtMGxXUVRifeJuoB4uotWrMr7XBCRF1Dfi",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQACBsO5VyOIMvXI6GoYimHEnA2/N41NiGxxr60prIurbaAVaVJe/o40LeVnDr96+n+wHezHFvafnQurCTg+xItaZKkw620ylje5ot5lZF7M3JIakUpDQduGFLPWW1i/vHsFjwCwuuQj6vJJN+pfy14tIwBKwan0Y9Ts2KfZ4d/6ChH8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGgcTOR+IjaLixVV7Ih68JLvx++7Zso/Uvv2jUrJy3qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwUFAwEAAAQvm+xX5IlLUScBAAAAAJyIh1NgI8ogzgnpQeuZo7Sk3k/BYKplgRarpDECZbpqAQAFBQMCAAAEEdw8SeAebE+ftwEAAAAAAAAABQMDAAIJkCWkiLzYKvgAAA==",
+    "lines": [
+      {
+        "level": "WARNING",
+        "action": "proposed.addMember",
+        "en": "Proposes to add BY3M…oapH (propose) to the multisig.",
+        "fr": "Propose d'ajouter BY3M…oapH (proposer) au multisig."
+      },
+      {
+        "level": "INFO",
+        "action": "squads.proposal.create",
+        "en": "Opens a proposal for the members to vote on. The SOL deposit for it is paid by YOU.",
+        "fr": "Ouvre une proposition soumise au vote des membres. Le dépôt en SOL est payé par TOI."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "squads.approve",
+        "en": "Votes YES on a proposal. What it does is not shown here: check it before voting.",
+        "fr": "Vote OUI à une proposition. Ce qu'elle fait n'est pas montré ici : vérifie-la avant de voter."
+      }
+    ]
+  },
+  {
+    "name": "nonce",
+    "what": "durable nonce, SOL send, account creation and a PumpSwap call, v0",
+    "network": "main",
+    "wallet": "cKMPzk7zmH7jrjdAAtNekzE5vRLyPhvBuwNF837Rfq8",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQARHAkMFB/BbuBSgh+6FPBM8NxSySceDJJJ5KM3d0+CcetfwapLG45YYmxEvNsxCJTKoOWVr/Nr6qBjFgd5zn72+r6Cx2sN0YLJ8FyJ6YqgDreEFd+7Jorw2nMtskL/jByz6VKQ3dMf6OeCLa7UoyCocbQVRC2PjnZ794o74vkwUy9w6jYCV6ssvt+SZr28uWbNj7W2j7yyizNvnCowfVKiUpPpQUlkWAVutJ9kTOPXQT6Py0ek1/KeRmuVQoPAXFM2GxrhzylxWQqbhoMGmVTpVtwZz9DR4iUu8oQPJOSeDy8CVLOmFvqmD/++Sl2Vn1rlwTSbP+ScVcZ7LlzOcAjGwQ6ApHdmM9266ytBtbyvIw3Cxflk0f7wvSHDRWG3dAUREZ3jJn80KBE/snqpem8RQnZYYpvqa5c+g63ghpKLAm0el/A/U/g4g6KORDIK9FSpGPOD63OyweonrGRjFZ6CwjYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAABpuIV/6rgYT7aH9jRhjANdrEOdwa6ztVmKDwAAAAAAEGp9UXGSxWjuCKhF9z0peIzwNcMUWyGrNE2AYuqUAAAAbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpBt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/w1hg4zr0+TuT4mVdzjLJAp/MgT7ckHmiVGyyIca77LjQwU3vyCXsZ2lCUIGLtlQGX0KY0xVtVxtNT4CQwY6ahj9RQd4GpeCSgaMvo/ZGWgXyUozz6LQuwsGNEl+3MbJQ3MxZckQjqFTqsizjgVoJ7lUnrUfEg1E9bsQXAXBZyG9w+mAEMonaeueRFJu/v1TX7fP1WLZm9tg5lQQNqJH1UnVgZCcAkHGE/9RqtJB2KHCKEb4uhJY7jSKarRcMhFzb5Icq4rwPGbq7TBY9qlG47vLeLxPnn4yh9uf3rUebGW84yXJY9OJInxuz0QKRSODYMLWhOZ2v8QhASOe9jb6fhZs6/W96qtSa3+4+bFIpmj/gw2lZGx9OTh50oklGw3JSOl8BcCnKj56S+NmjD3xy+N662ppP5Ra7QT+38AwWMbpHVvXxM20Op5SkQqWHFyYPgXThra6zpDum6dgXmrqAbWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGCwMEDgAEBAAAAAsCAAcMAgAAAKCGAQAAAAAADAAFApirAgAMAAkDQA0DAAAAAAAYBgAJAA0LDwEBEhgBABcRDQMJBQoZAhAPCxgaEggUFRMWGwYYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "lines": [
+      {
+        "level": "WARNING",
+        "action": "sys.nonce.advance",
+        "en": "This transaction does not expire: it could be sent much later, even months from now.",
+        "fr": "Cette transaction n'expire pas : elle pourrait être envoyée bien plus tard, même dans plusieurs mois."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.0001 SOL to 6he8…k2Wq.",
+        "fr": "Envoie 0,0001 SOL à 6he8…k2Wq."
+      },
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold wSOL, unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des wSOL, sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program",
+        "en": "Calls the program pAMM…fXEA, which this app cannot check. Accounts it gets: 24, yours included. It could do anything with them.",
+        "fr": "Appelle le programme pAMM…fXEA, que cette app ne sait pas lire. Comptes qu'il reçoit : 24, le tien compris. Il pourrait en faire n'importe quoi."
+      }
+    ]
+  },
+  {
+    "name": "set-authority",
+    "what": "SOL between two others, account creation paid by another, close authority given away, legacy",
+    "network": "main",
+    "wallet": "7rYvpnAuAbsPDNynRBpur2q79JNp8TSkVZBc5UScEQFA",
+    "transaction": "AwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMBBQnMJ0tV3EuW8rIvkOKP9W/AkPTLSYLu6qbMxrs148tUKg3PeX7Yc2Er+va+8B9zbUrn/SuSzJGgqJeZNgoVVlCwZdeuq2mefjEpKMI+SmKM1DM5p4Jgt9UBoRWXG83PdQnQ/MmkStpLZjc6ra+3elXygKK0Jrsntrj2JEvqv86kNAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAAG3fbh7nWP3hhCXbzkbM3athr8TYO5DSf+vfko2KGL/IyXJY9OJInxuz0QKRSODYMLWhOZ2v8QhASOe9jb6fhZCu3nGbZF9XSnY99KTFBdz6ExbNbUy7vGuTbirvZF3H0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQFAAUCpe8AAAQCAAEMAgAAAIDw+gIAAAAABwYBAwIIBAYBAQYCAwIjBgMBd4BBIuQftkMH/rvFDQw/XzHoPpukqLocla1MnsRHwfc=",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "sol.move",
+        "en": "Moves 0.05 SOL from Ejvv…Mgk1 to vunv…EMsu.",
+        "fr": "Déplace 0,05 SOL de Ejvv…Mgk1 vers vunv…EMsu."
+      },
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold unrecognized tokens (jfUo…rNDA), unless it already exists. The SOL deposit it needs is paid by vunv…EMsu and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des jetons non reconnus (jfUo…rNDA), sauf s'il existe déjà. La caution en SOL qu'il demande est payée par vunv…EMsu et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "WARNING",
+        "action": "auth.close.given",
+        "en": "Lets 93Uw…mxGv close your token account F4oN…QW1h and keep its SOL.",
+        "fr": "Permet à 93Uw…mxGv de fermer ton compte de jetons F4oN…QW1h et de garder ses SOL."
+      }
+    ]
+  },
+  {
+    "name": "failed",
+    "what": "a transaction that failed on chain: an unknown program and two SOL sends, v1",
+    "network": "main",
+    "wallet": "DcbyEwfKszzUBs6JuuSVq69q5PmHBg7df8fSrpd8ndH9",
+    "transaction": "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",
+    "lines": [
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program",
+        "en": "Calls the program 5Uma…h5YF, which this app cannot check. Accounts it gets: 57, yours included. It could do anything with them.",
+        "fr": "Appelle le programme 5Uma…h5YF, que cette app ne sait pas lire. Comptes qu'il reçoit : 57, le tien compris. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.0003296 SOL to A5wF…wn96.",
+        "fr": "Envoie 0,0003296 SOL à A5wF…wn96."
+      },
+      {
+        "level": "INFO",
+        "action": "sol.send",
+        "en": "Sends 0.002 SOL to DXXA…rqdf.",
+        "fr": "Envoie 0,002 SOL à DXXA…rqdf."
+      }
+    ]
+  },
+  {
+    "name": "close",
+    "what": "two account creations, a Meteora call, CloseAccount, v0",
+    "network": "main",
+    "wallet": "3A6Jq3TEHAwWiWNzkpKUsxLKj4h3FEqsDNhu3xhF7aZN",
+    "transaction": "AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAQAKECALmiqo/4Z4aVbTPzwzH1aJNELfxWC6jk4p1xP65HKJfm4QEbCnEcjnQfKCse+RIrPPWvgOjhL6rYhhx0Yv+m0MRz2ZrXEYeHn/B7i3O1Exjk08sA5o+zu/KbB1V7fw+uDb0nwLakLORKVMjb6uvLEKVHnu1rapJSzHr5PsUpSlw38Aebv52oqe5ih2TvQHx1++IHdyJc4wiuRM9Dh/xgFt1BL+x98BiSVnIV0P2HiGnV7RShofImra3hjXsH6h0wMGRm/lIRcy/+ytunLDm+e8jOW7xfcSayxDmzpAAAAAjJclj04kifG7PRApFI4NgwtaE5na/xCEBI572Nvp+FlHWIzojUF9epm7PeKZKHS8vrSbwPEe3BVYZVHFR9G9MgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABt324e51j94YQl285GzN2rYa/E2DuQ0n/r35KNihi/wGm4hX/quBhPtof2NGGMA12sQ53BrrO1WYoPAAAAAAAQbd9uHXZaGT2cvhRs7reawctIXtX1s3kTqM9YV+/wCpCS0hNWV6FZwrh9S2anDbjpdSOJ/3aq8gbO0GOjj5Wu3/bNjaFO1OCgw+IKdCqOBrzrd3aroRCNstecP1uMvOuJCgXE/JUBivfThOUogl4X508bKTqurOKoDOx4zkVQ2sAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFBgAFAuCTBAAHBgABAAgJCgEBBwYAAgALCQwBAQ0ODgMBAgQFCwgADAoNDw0ZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwDAgAAAQkA",
+    "lines": [
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold unrecognized tokens (5oWG…S11j), unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des jetons non reconnus (5oWG…S11j), sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "INFO",
+        "action": "ata.create",
+        "en": "Creates a token account for YOU, to hold wSOL, unless it already exists. The SOL deposit it needs is paid by YOU and goes to the owner of that account.",
+        "fr": "Crée un compte de jetons pour TOI, qui contiendra des wSOL, sauf s'il existe déjà. La caution en SOL qu'il demande est payée par TOI et revient au propriétaire de ce compte."
+      },
+      {
+        "level": "UNCHECKED",
+        "action": "unknown.program",
+        "en": "Calls the program cpam…1sGG, which this app cannot check. Accounts it gets: 14, yours included. It could do anything with them.",
+        "fr": "Appelle le programme cpam…1sGG, que cette app ne sait pas lire. Comptes qu'il reçoit : 14, le tien compris. Il pourrait en faire n'importe quoi."
+      },
+      {
+        "level": "INFO",
+        "action": "close.back",
+        "en": "Closes your token account pvu5…bfnZ; its SOL comes back to you.",
+        "fr": "Ferme ton compte de jetons pvu5…bfnZ ; ses SOL te reviennent."
+      }
+    ]
+  }
+]

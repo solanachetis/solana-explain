@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A plain question mark on grey: a demo, not a payment app. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF455A64"
+        android:pathData="M12,1A11,11 0,1 0,12 23A11,11 0,1 0,12 1z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11,16h2v2h-2zM12,6a4,4 0,0 0,-4 4h2a2,2 0,1 1,4 0c0,2 -3,1.750 -3,5h2c0,-2.250 3,-2.500 3,-5a4,4 0,0 0,-4 -4z" />
+</vector>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">solana-explain demo (devnet)</string>
+    <string name="first_line">Demo on devnet: no real money</string>
+    <string name="intro">See what the solana-explain library says about a transaction before you sign it.</string>
+
+    <string name="wallet_title">With your wallet</string>
+    <string name="wallet_note">Set your wallet to devnet. You need free devnet SOL: get it at https://faucet.solana.com</string>
+    <string name="connect">Connect wallet</string>
+    <string name="connected">Connected: %1$s</string>
+    <string name="not_connected">Not connected</string>
+    <string name="send_to_self">Send 0.001 SOL to myself</string>
+
+    <string name="examples_title">Examples, no real account</string>
+    <string name="examples_note">Made-up accounts: nobody can sign these examples. Continue opens your wallet, which may ask to connect. Nothing can be signed or sent. “Would fail” lines are normal: these accounts have no money.</string>
+    <string name="example_send">Example: a plain send</string>
+    <string name="example_unlimited">Example: unlimited permission</string>
+    <string name="example_unknown">Example: unknown program</string>
+    <string name="example_squads">Example: Squads proposal</string>
+    <string name="example_many">Example: many lines, long text</string>
+
+    <string name="server_title">Server used for the explanation</string>
+    <string name="server_note">Changes only the simulation in the sheet. Sending to yourself always uses devnet, even with “No server”.</string>
+    <string name="server_devnet">Devnet server</string>
+    <string name="server_none">No server (reading only)</string>
+    <string name="server_never_answers">A server that never answers</string>
+    <string name="server_refuses">A server that refuses at once</string>
+
+    <string name="connecting">Waiting for the wallet…</string>
+    <string name="connect_done">Wallet connected.</string>
+    <string name="connect_failed">The wallet did not connect. Check that it supports devnet and is set to it, then try again.</string>
+    <string name="asking_blockhash">Preparing the transaction with devnet…</string>
+    <string name="blockhash_failed">Devnet did not give a usable answer. Try again in a moment. Nothing was signed or sent.</string>
+    <string name="reviewing">Waiting for your choice, then for the wallet…</string>
+    <string name="screen_recreated">Cancelled because the screen was rebuilt. Nothing was signed or sent. Try again.</string>
+
+    <string name="copy_signature">Copy the signature</string>
+    <string name="outcome_sent">Sent (%1$s). Waiting for confirmation, up to 60 seconds…</string>
+    <string name="outcome_confirmed">Success: the transaction %1$s is confirmed on devnet.</string>
+    <string name="outcome_failed_on_chain">The transaction %1$s failed on devnet. Nothing was transferred. The fee may have been charged.</string>
+    <string name="outcome_not_confirmed">The transaction %1$s is not confirmed yet. Check that your wallet is set to devnet. Look it up on a devnet explorer before sending again.</string>
+    <string name="outcome_cancelled">Cancelled. Nothing was signed or sent.</string>
+    <string name="outcome_declined">The wallet did not sign. Nothing was sent. If you did not refuse, connect again.</string>
+    <string name="outcome_no_wallet">No wallet app that can answer was found on this phone.</string>
+    <string name="outcome_mismatch">Nothing was signed. If the wallet used another account, connect again. If a second account of yours also pays or signs, this app cannot send the transaction.</string>
+    <string name="outcome_failed_not_sent">Something went wrong. The wallet never got the transaction. You can try again.</string>
+    <string name="outcome_failed_maybe_sent">Something went wrong. The transaction may have been sent anyway. Check your wallet’s history before trying again.</string>
+    <string name="example_wallet_mismatch">This is expected: the example uses a made-up address. Nothing was signed or sent.</string>
+    <string name="example_declined">The wallet did not connect, so it never got the example. Nothing was signed or sent.</string>
+</resources>

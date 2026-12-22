@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The language of this file: the sentences of the explanation are asked in it too. -->
+    <string name="explain_language">en</string>
+    <string name="explain_title">Before you sign</string>
+    <string name="explain_checking">Checking…</string>
+    <string name="explain_level_danger">Danger</string>
+    <string name="explain_level_warning">Warning</string>
+    <string name="explain_level_unchecked">Not checked</string>
+    <string name="explain_level_info">Information</string>
+    <string name="explain_group_wallet">For you and your wallet</string>
+    <string name="explain_group_vault">If the proposal passes (in the vault)</string>
+    <string name="explain_more_below">↓ More below</string>
+    <string name="explain_see_above_danger">↑ Danger: see above</string>
+    <string name="explain_see_above_warning">↑ Warning: see above</string>
+    <string name="explain_see_above_unchecked">↑ Not checked: see above</string>
+    <string name="explain_simulation_unavailable">Simulation unavailable: the effects on your balances could not be checked.</string>
+    <string name="explain_balances">Your balances according to the simulation (before → after)</string>
+    <string name="explain_balances_others">Your other tokens according to the simulation (before → after)</string>
+    <string name="explain_balance_change">%1$s: %2$s → %3$s</string>
+    <string name="explain_cancel">Cancel</string>
+    <string name="explain_continue">Continue</string>
+    <string name="explain_continue_anyway">Continue anyway</string>
+</resources>

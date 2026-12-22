@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explain_language">fr</string>
+    <string name="explain_title">Avant de signer</string>
+    <string name="explain_checking">Vérification…</string>
+    <string name="explain_level_danger">Danger</string>
+    <string name="explain_level_warning">Attention</string>
+    <string name="explain_level_unchecked">Non vérifié</string>
+    <string name="explain_level_info">Information</string>
+    <string name="explain_group_wallet">Pour toi et ton wallet</string>
+    <string name="explain_group_vault">Si la proposition passe (dans le coffre)</string>
+    <string name="explain_more_below">↓ La suite plus bas</string>
+    <string name="explain_see_above_danger">↑ Danger : à lire plus haut</string>
+    <string name="explain_see_above_warning">↑ Attention : à lire plus haut</string>
+    <string name="explain_see_above_unchecked">↑ Non vérifié : plus haut</string>
+    <string name="explain_simulation_unavailable">Simulation indisponible : les effets sur tes soldes n\'ont pas pu être vérifiés.</string>
+    <string name="explain_balances">Tes soldes d\'après la simulation (avant → après)</string>
+    <string name="explain_balances_others">Tes autres jetons d\'après la simulation (avant → après)</string>
+    <string name="explain_balance_change">%1$s : %2$s → %3$s</string>
+    <string name="explain_cancel">Annuler</string>
+    <string name="explain_continue">Continuer</string>
+    <string name="explain_continue_anyway">Continuer quand même</string>
+</resources>
