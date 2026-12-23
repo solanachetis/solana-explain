@@ -30,5 +30,14 @@ jobs:
           distribution: temurin
           java-version: '21'
       - uses: gradle/actions/setup-gradle@v6
+      # The Android image of the compose tests, which Robolectric downloads outside Gradle.
+      - uses: actions/cache@v6
+        if: startsWith(matrix.name, 'Android')
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-${{ hashFiles('compose/build.gradle.kts') }}
       - name: Build, test and check that JitPack can publish
         run: ./gradlew ${{ matrix.tasks }} --stacktrace
+        env:
+          # Maven Central often answers 429 to GitHub's shared machines: read that image from Google's mirror of it.
+          JAVA_TOOL_OPTIONS: -Drobolectric.dependency.repo.url=https://maven-central.storage-download.googleapis.com/maven2
