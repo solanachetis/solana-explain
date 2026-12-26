@@ -100,7 +100,7 @@ private fun Run.vaultMessage(bytes: ByteArray, multisig: SolanaPublicKey, vaultI
     }
     val readers = Readers(vaults, first, walletSigns)
     val before = out.alerts.size
-    message.instructions.forEach { instruction(it, readers, out) }
+    among(message.instructions) { message.instructions.forEach { instruction(it, readers, out) } }
     val fromTable = message.instructions.any { ix ->
         ix.programId.same(VaultMessage.FROM_LOOKUP_TABLE) ||
             ix.accounts.any { it.publicKey.same(VaultMessage.FROM_LOOKUP_TABLE) }

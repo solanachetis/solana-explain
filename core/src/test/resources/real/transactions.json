@@ -124,10 +124,10 @@
     "transaction": "AgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgEECB4/gbOq2W8icaJ6CMxsdRO3kCIuNIp1ao1w3xldIQJW++4RvhmIJ+9uR+5jJP89Q+u5FYfCLKyyKdyvpbYH7mbQxmeV35zT6+p9kLswAqK/F/OlFPGGipMrkqkCbDkwMRWWNehiGGlAmjSILzkAtEf2IP8KfF5AcSX1bxWHoYS6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGm4hX/quBhPtof2NGGMA12sQ53BrrO1WYoPAAAAAAAQan1RcZLFxRIYzJTD1K8X9Y2u4Im6H9ROPb2YoAAAAABt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMEAwACAXIDAAAA++4RvhmIJ+9uR+5jJP89Q+u5FYfCLKyyKdyvpbYH7mYWAAAAAAAAAGEgc2FtcGxlIG5vdGUgd3JpdHRlbiBuFIwAAAAAAKUAAAAAAAAABt324ddloZPZy+FGzut5rBy0he1fWzeROoz1hX7/AKkHBAIFAQYBAQcDAgMBAQk=",
     "lines": [
       {
-        "level": "INFO",
+        "level": "WARNING",
         "action": "sys.createAccount",
-        "en": "Takes 0.00918027 SOL out of your wallet and puts it into a new account F3yG…MLkg (program Token). This SOL only comes back if that account is set up in your wallet's name.",
-        "fr": "Sort 0,00918027 SOL de ton wallet et les place dans un nouveau compte F3yG…MLkg (programme Token). Ces SOL ne reviennent que si ce compte est mis au nom de ton wallet."
+        "en": "Takes 0.00918027 SOL out of your wallet and puts it into a new account F3yG…MLkg (program Token). No step seen here sets this account up in your wallet's name: someone else could take control of it, and of this SOL.",
+        "fr": "Sort 0,00918027 SOL de ton wallet et les place dans un nouveau compte F3yG…MLkg (programme Token). Aucune étape vue ici ne met ce compte au nom de ton wallet : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL."
       },
       {
         "level": "WARNING",

@@ -193,7 +193,8 @@ class VaultSignerTest {
         for (ix in both(message(ephemeral, createAccount))) {
             val alerts = check(ix)
             assertEquals(listOf("sys.createAccount"), actions(alerts), alerts.toString())
-            assertEquals(Level.INFO, alerts.single().level)
+            // Nothing sets it up afterwards: that is what is warned about, not a takeover of the vault.
+            assertEquals(Level.WARNING, alerts.single().level)
         }
     }
 

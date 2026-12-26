@@ -34,13 +34,13 @@ In your module's `build.gradle.kts`, add **one** of these lines:
 ```kotlin
 dependencies {
     // Android, with the sheet. Brings the two others and Mobile Wallet Adapter.
-    implementation("com.github.Solanachetis.solana-explain:compose:0.1.0")
+    implementation("com.github.Solanachetis.solana-explain:compose:0.1.1")
 
     // Or: reading and simulation, no Android.
-    // implementation("com.github.Solanachetis.solana-explain:simulation:0.1.0")
+    // implementation("com.github.Solanachetis.solana-explain:simulation:0.1.1")
 
     // Or: reading only, no network.
-    // implementation("com.github.Solanachetis.solana-explain:core:0.1.0")
+    // implementation("com.github.Solanachetis.solana-explain:core:0.1.1")
 }
 ```
 

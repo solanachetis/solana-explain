@@ -214,7 +214,7 @@ class NoSilentInstructionTest {
 
     @Test
     fun `create account prefunded reads like create account`() {
-        val mine = check(prefunded(account, me, token)).one(Level.INFO, "sys.createAccount")
+        val mine = check(prefunded(account, me, token)).one(Level.WARNING, "sys.createAccount")
         assertContains(mine.message, "Takes 1.5 SOL out of your wallet")
         assertContains(mine.message, short(account))
         val theirs = check(prefunded(account, other, token)).one(Level.INFO, "sys.createAccount")

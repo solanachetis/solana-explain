@@ -33,6 +33,16 @@ internal fun canMoveNothing(ix: TransactionInstruction): Boolean = when (parseTo
     else -> false
 }
 
+/** In whose name [ix] sets up a token account or a mint. Null for anything else, a group of signers included. */
+internal fun tokenSetUpFor(ix: TransactionInstruction): SolanaPublicKey? = when (val t = parseToken(ix)) {
+    is Token.InitializeAccount -> t.owner
+    is Token.InitializeAccount2 -> t.owner
+    is Token.InitializeAccount3 -> t.owner
+    is Token.InitializeMint -> t.mintAuthority
+    is Token.InitializeMint2 -> t.mintAuthority
+    else -> null
+}
+
 internal fun Run.tokenRules(ix: TransactionInstruction, me: SolanaPublicKey, out: Findings) {
     if (ix.data.firstOrNull() == BATCH) return batch(ix, me, out)
     // A transfer of a mint with a hook takes more accounts than the four of its own, and runs the mint's program:

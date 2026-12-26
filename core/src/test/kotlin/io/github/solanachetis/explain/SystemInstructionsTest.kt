@@ -41,8 +41,8 @@ class SystemInstructionsTest {
         ix(u32(0) + u64(sol) + u64(space) + owner.bytes, funder, new)
     private fun assign(who: SolanaPublicKey, owner: SolanaPublicKey) = ix(u32(1) + owner.bytes, who)
     private fun send(from: SolanaPublicKey, to: SolanaPublicKey) = ix(u32(2) + u64(sol), from, to)
-    private fun createWithSeed(funder: SolanaPublicKey, base: SolanaPublicKey, owner: SolanaPublicKey) =
-        ix(u32(3) + base.bytes + seed("stake:0") + u64(sol) + u64(200uL) + owner.bytes, funder, account, base)
+    private fun createWithSeed(funder: SolanaPublicKey, base: SolanaPublicKey, owner: SolanaPublicKey, space: ULong = 0uL) =
+        ix(u32(3) + base.bytes + seed("stake:0") + u64(sol) + u64(space) + owner.bytes, funder, account, base)
     private fun advance(authority: SolanaPublicKey = me) = ix(u32(4), account, third, authority)
     private fun withdraw(to: SolanaPublicKey, authority: SolanaPublicKey = me) =
         ix(u32(5) + u64(sol), account, to, third, third, authority)
@@ -76,17 +76,20 @@ class SystemInstructionsTest {
 
     @Test
     fun `create account shows the SOL it costs`() {
-        assertOne(create(me, account, system), Level.INFO, "sys.createAccount", "1.5 SOL", short(account), "System")
-        assertOne(create(me, account, token), Level.INFO, "sys.createAccount", "program Token)")
-        assertOne(create(me, account, token2022), Level.INFO, "sys.createAccount", "Token-2022")
-        assertOne(create(me, account, stake), Level.INFO, "sys.createAccount", "Solana Stake")
-        assertOne(create(me, account, other), Level.UNCHECKED, "sys.createAccount", "1.5 SOL", short(other))
+        assertOne(create(me, account, system, space = 0uL), Level.INFO, "sys.createAccount", "1.5 SOL", short(account), "System")
+        // Nothing sets these up: whoever does it first controls the SOL.
+        assertOne(create(me, account, system), Level.WARNING, "sys.createAccount", "1.5 SOL", short(account), "System")
+        assertOne(create(me, account, token), Level.WARNING, "sys.createAccount", "program Token)")
+        assertOne(create(me, account, token2022), Level.WARNING, "sys.createAccount", "Token-2022")
+        assertOne(create(me, account, stake), Level.WARNING, "sys.createAccount", "Solana Stake")
+        assertOne(create(me, account, other), Level.WARNING, "sys.createAccount", "1.5 SOL", short(other))
     }
 
     @Test
     fun `create account with seed`() {
         assertOne(createWithSeed(me, me, system), Level.INFO, "sys.createAccount", "1.5 SOL", short(account), "System")
-        assertOne(createWithSeed(me, me, other), Level.UNCHECKED, "sys.createAccount", "1.5 SOL", short(other))
+        assertOne(createWithSeed(me, me, system, space = 200uL), Level.WARNING, "sys.createAccount", "1.5 SOL", short(account))
+        assertOne(createWithSeed(me, me, other), Level.WARNING, "sys.createAccount", "1.5 SOL", short(other))
     }
 
     @Test
@@ -259,13 +262,21 @@ class SystemInstructionsTest {
     )
 
     @Test
-    fun `an account for another program says when the SOL comes back`() = assertSentences(
-        create500(me, token), inVault = false, Level.INFO, "sys.createAccount",
+    fun `an account for another program that nothing sets up says who can take the SOL`() = assertSentences(
+        create500(me, token), inVault = false, Level.WARNING, "sys.createAccount",
         "Takes 500 SOL out of your wallet and puts it into a new account ${short(account)} (program Token). " +
-            "This SOL only comes back if that account is set up in your wallet's name.",
+            "No step seen here sets this account up in your wallet's name: someone else could take control of it, and of this SOL.",
         "Sort 500 SOL de ton wallet et les place dans un nouveau compte ${short(account)} (programme Token). " +
-            "Ces SOL ne reviennent que si ce compte est mis au nom de ton wallet.",
+            "Aucune étape vue ici ne met ce compte au nom de ton wallet : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
     )
+
+    @Test
+    fun `an account set up in my name in the same transaction stays calm`() {
+        val setUp = TransactionInstruction(token, listOf(account, other).map { AccountMeta(it, false, true) }, byteArrayOf(18) + me.bytes)
+        val alert = alerts(create500(me, token), setUp).single()
+        assertEquals(Level.INFO, alert.level)
+        assertContains(alert.message, "This SOL only comes back if that account is set up in your wallet's name.")
+    }
 
     @Test
     fun `inside a vault the payment is the vault's`() {
@@ -284,11 +295,11 @@ class SystemInstructionsTest {
                 "La personne qui détient la clé de l'adresse ${short(third)} contrôle ces SOL.",
         )
         assertSentences(
-            create500(vault, token), inVault = true, Level.INFO, "sys.createAccount",
+            create500(vault, token), inVault = true, Level.WARNING, "sys.createAccount",
             "Takes 500 SOL out of the vault and puts it into a new account ${short(account)} (program Token). " +
-                "This SOL only comes back if that account is set up in the vault's name.",
+                "No step seen here sets this account up in the vault's name: someone else could take control of it, and of this SOL.",
             "Sort 500 SOL du coffre et les place dans un nouveau compte ${short(account)} (programme Token). " +
-                "Ces SOL ne reviennent que si ce compte est mis au nom du coffre.",
+                "Aucune étape vue ici ne met ce compte au nom du coffre : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
         )
     }
 

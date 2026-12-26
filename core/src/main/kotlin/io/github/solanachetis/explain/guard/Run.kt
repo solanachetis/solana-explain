@@ -8,6 +8,21 @@ import io.github.solanachetis.explain.Level
 internal class Run(val tx: GuardTexts, val wallet: SolanaPublicKey) {
     val vaults = VaultFinder()
 
+    /** The instructions that run together with the one being read, those of token batches apart. */
+    var steps: List<TransactionInstruction> = emptyList()
+        private set
+
+    /** Reads with [ixs] as the [steps]: a transaction, or the content of one proposal. */
+    inline fun <T> among(ixs: List<TransactionInstruction>, read: () -> T): T {
+        val outer = steps
+        steps = ixs.flatMap { if (isTokenBatch(it)) readBatch(it).first else listOf(it) }
+        try {
+            return read()
+        } finally {
+            steps = outer
+        }
+    }
+
     /** [meListed]: a table account may be [me], which the whole instruction (the batch, for one of its items) lists. */
     fun checkOne(
         ix: TransactionInstruction, me: SolanaPublicKey, i: Int, depth: Int = 0, asWallet: Boolean = false,

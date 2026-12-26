@@ -5,10 +5,13 @@ import com.solana.publickey.SolanaPublicKey
 import com.solana.transaction.TransactionInstruction
 import io.github.solanachetis.explain.Level
 import io.github.solanachetis.explain.littleEndian
+import io.github.solanachetis.explain.squads.VaultMessage
 import io.github.solanachetis.explain.u64
 
 // https://github.com/anza-xyz/solana-sdk/blob/master/address/src/lib.rs (MAX_SEED_LEN)
 private const val MAX_SEED_LENGTH = 32uL
+
+private const val STAKE = "Stake11111111111111111111111111111111111111"
 
 // Layouts and account order: https://github.com/anza-xyz/solana-sdk/blob/master/system-interface/src/instruction.rs
 // The program ignores bytes after what it reads, so only missing bytes or accounts make an instruction
@@ -151,6 +154,11 @@ private fun Run.created(
         level, "sys.createAccount.other", amount, short(account), programName(owner), short(funder),
         action = "sys.createAccount",
     )
+    // A program lets anyone set up an account it owns and that nobody has set up yet, even one derived from the wallet's
+    // key: whoever does it first controls the SOL. The same goes for space reserved under System, see [allocated].
+    if ((owner.base58() != SYSTEM || space != 0uL) && steps.none { it.programId.same(owner) && setsUp(it, account, me) }) {
+        return out.say(Level.WARNING, "sys.createAccount.open", amount, short(account), programName(owner), action = "sys.createAccount")
+    }
     // Derived from the wallet's own key: the SOL stays under its control.
     if (account.same(me) || base?.same(me) == true) {
         return out.say(level, "sys.createAccount", amount, short(account), programName(owner))
@@ -165,6 +173,24 @@ private fun Run.created(
         level, "sys.createAccount.$variant", amount, short(account), programName(owner), base?.let(::short) ?: "",
         action = "sys.createAccount",
     )
+}
+
+/**
+ * Whether [ix] sets up [account] so that [me] controls the SOL in it. Setting up works only once, so nobody else can
+ * have done it in between. An address from a lookup table that is not known could be any other: it never counts.
+ * Stake: https://github.com/solana-program/stake/blob/main/interface/src/instruction.rs (Initialize: who delegates, then
+ * who withdraws).
+ */
+private fun Run.setsUp(ix: TransactionInstruction, account: SolanaPublicKey, me: SolanaPublicKey): Boolean {
+    if (account.same(VaultMessage.FROM_LOOKUP_TABLE) || ix.accounts.firstOrNull()?.publicKey?.same(account) != true) return false
+    val d = ix.data
+    fun names(tag: Long, at: Int) = d.size >= at + 32 && littleEndian(d, 0, 4).toLong() == tag && SolanaPublicKey(d.copyOfRange(at, at + 32)).same(me)
+    return when (ix.programId.base58()) {
+        TOKEN, TOKEN_2022 -> tokenSetUpFor(ix)?.same(me) == true
+        SYSTEM -> names(6, 4)
+        STAKE -> names(0, 36)
+        else -> false
+    }
 }
 
 /**
