@@ -250,7 +250,8 @@ class EveryReadingTest {
             val readers = (if (lost) signers.filter { it !== me } else listOf(vault)).map { it to false } +
                 (if (me in signers) listOf(me to true) else emptyList())
             val run = Run(GuardTexts.EN, me)
-            for (instruction in VaultMessage.decode(bytes).instructions) {
+            // Together, as the output was read: what a payment says depends on the instructions around it.
+            run.inOrder(VaultMessage.decode(bytes).instructions) { _, instruction ->
                 val units = if (isTokenBatch(instruction)) readBatch(instruction).first else listOf(instruction)
                 for (unit in units) for ((reader, asWallet) in readers) {
                     val names = instruction.accounts.any { it.publicKey.base58() == reader.base58() }
@@ -265,6 +266,7 @@ class EveryReadingTest {
                         }
                     }
                 }
+                emptyList<Unit>()
             }
         }
     }

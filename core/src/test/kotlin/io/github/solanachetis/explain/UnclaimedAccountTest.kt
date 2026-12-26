@@ -89,4 +89,38 @@ class UnclaimedAccountTest {
         // Of a stake account, who withdraws counts, not who delegates.
         assertEquals(Level.WARNING, created(create(stake, 200), ix(stake, le(0, 4) + me.bytes + thief.bytes + ByteArray(48), fresh, key(51))).level)
     }
+
+    private fun small(payer: SolanaPublicKey = me) = create(token, 165, payer).let { big ->
+        TransactionInstruction(big.programId, big.accounts, big.data.copyOf().also { le(2_039_280, 8).copyInto(it, 4 + 32 + 8 + 1) })
+    }
+    private fun close(owner: SolanaPublicKey = me) = ix(token, byteArrayOf(9), fresh, owner, owner)
+    private fun all(vararg ixs: TransactionInstruction) = TransactionGuard.check(ixs.toList(), me).filter { it.action == "sys.createAccount" }
+
+    @Test
+    fun `an account closed and created again has to be set up again`() {
+        // The first one was in the name of the wallet, not the second one, which holds the 1000 SOL.
+        val both = all(small(), setUp(me), close(), create(token, 165))
+        assertEquals(listOf(Level.INFO, Level.WARNING), both.map { it.level })
+        assertContains(both.last().message, "Takes 1000 SOL out of your wallet")
+        // It was already there before this transaction.
+        assertEquals(Level.WARNING, created(setUp(me), close(), create(token, 165)).level)
+        // Set up and closed in one batch.
+        val inBatch = ix(token, byteArrayOf(-1, 2, 33, 18) + me.bytes + byteArrayOf(3, 1, 9), fresh, mint, fresh, me, me)
+        assertEquals(Level.WARNING, created(inBatch, create(token, 165)).level)
+        // The very same instruction twice: its place counts, not what it holds.
+        val twice = create(token, 165)
+        assertEquals(listOf(Level.INFO, Level.WARNING), all(twice, setUp(me), close(), twice).map { it.level })
+        // Inside a proposal.
+        assertEquals(Level.WARNING, all(proposal(small(vault), setUp(vault), close(vault), create(token, 165, vault))).last().level)
+        // Set up again too: nothing to fear.
+        assertEquals(listOf(Level.INFO, Level.INFO), all(small(), setUp(me), close(), create(token, 165), setUp(me)).map { it.level })
+    }
+
+    @Test
+    fun `only the first one to set it up counts`() {
+        // The thief takes the 1000 SOL, then leaves an empty account to the wallet.
+        val stolen = all(create(token, 165), setUp(thief), close(thief), small(), setUp(me))
+        assertEquals(listOf(Level.WARNING, Level.INFO), stolen.map { it.level })
+        assertContains(stolen.first().message, "1000 SOL")
+    }
 }

@@ -126,8 +126,8 @@
       {
         "level": "WARNING",
         "action": "sys.createAccount",
-        "en": "Takes 0.00918027 SOL out of your wallet and puts it into a new account F3yG…MLkg (program Token). No step seen here sets this account up in your wallet's name: someone else could take control of it, and of this SOL.",
-        "fr": "Sort 0,00918027 SOL de ton wallet et les place dans un nouveau compte F3yG…MLkg (programme Token). Aucune étape vue ici ne met ce compte au nom de ton wallet : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL."
+        "en": "Takes 0.00918027 SOL out of your wallet and puts it into a new account F3yG…MLkg (program Token). Nothing seen here guarantees that only your wallet will control this account: someone else could take control of it, and of this SOL.",
+        "fr": "Sort 0,00918027 SOL de ton wallet et les place dans un nouveau compte F3yG…MLkg (programme Token). Rien ici ne garantit que seul ton wallet contrôlera ce compte : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL."
       },
       {
         "level": "WARNING",

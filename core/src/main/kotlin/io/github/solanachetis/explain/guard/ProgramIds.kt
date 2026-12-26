@@ -13,6 +13,8 @@ internal const val TOKEN_2022 = "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
 internal const val SQUADS = "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf"
 // https://www.solana-program.com/docs/associated-token-account
 internal const val ASSOCIATED_TOKEN = "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL"
+// https://raw.githubusercontent.com/anza-xyz/solana-sdk/master/sdk-ids/src/lib.rs
+internal const val STAKE = "Stake11111111111111111111111111111111111111"
 // The three memo ids (versions 4, 3 and 1): https://github.com/solana-program/memo/blob/main/interface/src/lib.rs
 // Version 4 only checks the signatures of the accounts it gets and logs the text, as before:
 // https://github.com/solana-program/memo/blob/c72a24525ceeef3bbe3eefc769e94a75a31fd9e2/program/src/entrypoint.rs

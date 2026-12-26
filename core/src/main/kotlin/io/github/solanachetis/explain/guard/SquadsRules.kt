@@ -58,7 +58,14 @@ internal fun Run.squadsRules(ix: TransactionInstruction, me: SolanaPublicKey, ou
             val mint = s.mint
             // Without a mint account, the program moves SOL.
             val amount = if (mint == null) sol(s.amount) else tokens(s.amount, mint, s.decimals.toInt())
-            out.say(Level.INFO, "squads.spendingLimitUse", amount, short(s.destination))
+            // Fine when it ends up with the reader, the vault it comes from or the member who spends it.
+            val owners = listOf(me, s.vault, s.member)
+            val open = if (mint == null) owners.map { leftOpen(s.destination, it, out) }.takeIf { null !in it }?.first() else null
+            if (open == null) out.say(Level.INFO, "squads.spendingLimitUse", amount, short(s.destination))
+            else out.say(
+                Level.WARNING, if (open.certain) "squads.spendingLimitUse.open" else "squads.spendingLimitUse.maybe",
+                amount, short(s.destination), programName(open.program), action = "squads.spendingLimitUse",
+            )
         }
         // Steps that move nothing but the SOL deposit of the accounts they create or close.
         is Squads.ProposalCreate -> out.say(
@@ -100,7 +107,10 @@ private fun Run.vaultMessage(bytes: ByteArray, multisig: SolanaPublicKey, vaultI
     }
     val readers = Readers(vaults, first, walletSigns)
     val before = out.alerts.size
-    among(message.instructions) { message.instructions.forEach { instruction(it, readers, out) } }
+    inOrder(message.instructions) { _, ix ->
+        instruction(ix, readers, out)
+        emptyList<Unit>()
+    }
     val fromTable = message.instructions.any { ix ->
         ix.programId.same(VaultMessage.FROM_LOOKUP_TABLE) ||
             ix.accounts.any { it.publicKey.same(VaultMessage.FROM_LOOKUP_TABLE) }

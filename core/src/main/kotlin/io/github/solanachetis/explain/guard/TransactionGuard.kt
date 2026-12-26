@@ -49,7 +49,7 @@ public object TransactionGuard {
 
     public fun check(instructions: List<TransactionInstruction>, wallet: SolanaPublicKey, texts: GuardTexts = GuardTexts.EN): List<Alert> {
         val run = Run(texts, wallet)
-        return run.among(instructions) { instructions.flatMapIndexed { i, ix -> run.checkOne(ix, wallet, i) } }
+        return run.inOrder(instructions) { i, ix -> run.checkOne(ix, wallet, i) }
     }
 
     /**

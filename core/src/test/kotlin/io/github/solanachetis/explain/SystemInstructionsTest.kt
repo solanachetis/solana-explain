@@ -265,9 +265,9 @@ class SystemInstructionsTest {
     fun `an account for another program that nothing sets up says who can take the SOL`() = assertSentences(
         create500(me, token), inVault = false, Level.WARNING, "sys.createAccount",
         "Takes 500 SOL out of your wallet and puts it into a new account ${short(account)} (program Token). " +
-            "No step seen here sets this account up in your wallet's name: someone else could take control of it, and of this SOL.",
+            "Nothing seen here guarantees that only your wallet will control this account: someone else could take control of it, and of this SOL.",
         "Sort 500 SOL de ton wallet et les place dans un nouveau compte ${short(account)} (programme Token). " +
-            "Aucune étape vue ici ne met ce compte au nom de ton wallet : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
+            "Rien ici ne garantit que seul ton wallet contrôlera ce compte : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
     )
 
     @Test
@@ -297,9 +297,9 @@ class SystemInstructionsTest {
         assertSentences(
             create500(vault, token), inVault = true, Level.WARNING, "sys.createAccount",
             "Takes 500 SOL out of the vault and puts it into a new account ${short(account)} (program Token). " +
-                "No step seen here sets this account up in the vault's name: someone else could take control of it, and of this SOL.",
+                "Nothing seen here guarantees that only the vault will control this account: someone else could take control of it, and of this SOL.",
             "Sort 500 SOL du coffre et les place dans un nouveau compte ${short(account)} (programme Token). " +
-                "Aucune étape vue ici ne met ce compte au nom du coffre : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
+                "Rien ici ne garantit que seul le coffre contrôlera ce compte : quelqu'un d'autre pourrait en prendre le contrôle, et garder ces SOL.",
         )
     }
 

@@ -34,13 +34,13 @@ In your module's `build.gradle.kts`, add **one** of these lines:
 ```kotlin
 dependencies {
     // Android, with the sheet. Brings the two others and Mobile Wallet Adapter.
-    implementation("com.github.Solanachetis.solana-explain:compose:0.1.1")
+    implementation("com.github.Solanachetis.solana-explain:compose:0.1.2")
 
     // Or: reading and simulation, no Android.
-    // implementation("com.github.Solanachetis.solana-explain:simulation:0.1.1")
+    // implementation("com.github.Solanachetis.solana-explain:simulation:0.1.2")
 
     // Or: reading only, no network.
-    // implementation("com.github.Solanachetis.solana-explain:core:0.1.1")
+    // implementation("com.github.Solanachetis.solana-explain:core:0.1.2")
 }
 ```
 
@@ -249,6 +249,8 @@ Also: simulation never removes a line or lowers a level, and a token is called b
 
 **What is not covered**
 - Unknown programs stay `UNCHECKED`. That includes most swaps.
+- SOL put in an account that nobody controls yet is a `WARNING` only when that account is opened in the same transaction, or in the same transaction of a Squads proposal. Nothing is known of an account opened before, in another transaction of a Squads batch, or by a program that is not read: the payment is then a plain `INFO`.
+- Of the Stake program, only who can withdraw is read. Everything else in it stays `UNCHECKED`, withdrawals and lockups included.
 - v1 transactions are read, not simulated.
 - Descriptions from IDLs ("Phase B") are not done.
 - The sheet only signs **and sends**, one transaction at a time. No message signing.

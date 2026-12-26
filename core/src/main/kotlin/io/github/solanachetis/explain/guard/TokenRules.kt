@@ -43,6 +43,13 @@ internal fun tokenSetUpFor(ix: TransactionInstruction): SolanaPublicKey? = when 
     else -> null
 }
 
+/** Who will be able to close the Token-2022 mint that [ix] prepares (InitializeMintCloseAuthority), if anyone. */
+internal fun mintCloseAuthority(ix: TransactionInstruction): SolanaPublicKey? {
+    val d = ix.data
+    if (ix.programId.base58() != TOKEN_2022 || d.size < 34 || d[0].toInt() != 25 || d[1].toInt() == 0) return null
+    return SolanaPublicKey(d.copyOfRange(2, 34))
+}
+
 internal fun Run.tokenRules(ix: TransactionInstruction, me: SolanaPublicKey, out: Findings) {
     if (ix.data.firstOrNull() == BATCH) return batch(ix, me, out)
     // A transfer of a mint with a hook takes more accounts than the four of its own, and runs the mint's program:

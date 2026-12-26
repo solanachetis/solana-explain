@@ -77,6 +77,10 @@ internal class Findings(
     fun isMe(key: SolanaPublicKey, me: SolanaPublicKey) =
         key.same(me) || tableMayBeMe && key.same(VaultMessage.FROM_LOOKUP_TABLE)
 
+    /** Whether [key] can be [account] on chain: in a proposal, one of them can be the copy from a table. */
+    fun canBe(key: SolanaPublicKey, account: SolanaPublicKey) = key.same(account) ||
+        depth > 0 && (key.same(VaultMessage.FROM_LOOKUP_TABLE) || account.same(VaultMessage.FROM_LOOKUP_TABLE))
+
     /** The permission of [me] is used: as owner or authority, or as a signer of a multisig that is. */
     fun signs(me: SolanaPublicKey, authority: SolanaPublicKey, signers: List<SolanaPublicKey>) =
         isMe(authority, me) || signers.any { isMe(it, me) }

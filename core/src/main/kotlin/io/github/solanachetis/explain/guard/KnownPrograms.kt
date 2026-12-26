@@ -25,7 +25,7 @@ public object KnownPrograms {
             "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4", "Jupiter v6",
             "https://developers.jup.ag/docs/swap/routing/rfq/v2/streaming.md",
         ),
-        Triple("Stake11111111111111111111111111111111111111", "Solana Stake", ANZA_IDS),
+        Triple(STAKE, "Solana Stake", ANZA_IDS),
         Triple(ADDRESS_LOOKUP_TABLE_PROGRAM, "Solana Address Lookup Table", ANZA_IDS),
         Triple(
             "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s", "Metaplex Token Metadata",
