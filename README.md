@@ -1,5 +1,9 @@
 # solana-explain
 
+[![CI](https://github.com/solanachetis/solana-explain/actions/workflows/ci.yml/badge.svg)](https://github.com/solanachetis/solana-explain/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/solanachetis/solana-explain)](https://github.com/solanachetis/solana-explain/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 A Kotlin library that says in plain words what a Solana transaction does, before the user signs it. English and French. For Android apps (with a ready-made Compose sheet) and for plain Kotlin/JVM.
 
 Real output, for two sample transactions:
@@ -319,3 +323,17 @@ Then:
 ## License
 
 [MIT](LICENSE)
+
+---
+
+## SolanaChetis Seeker Toolkit
+
+Part of a modular set of open-source tools for building and testing Solana Seeker apps:
+
+- [`mwa-test-kit`](https://github.com/solanachetis/mwa-test-kit) — Fake MWA 2.0 / Seeker Connect wallet for JVM & Android tests
+- [`solana-explain`](https://github.com/solanachetis/solana-explain) — Plain-language Solana transaction explainer (EN/FR + Compose sheet)
+- [`sgt-kotlin`](https://github.com/solanachetis/sgt-kotlin) — Seeker Genesis Token (SGT) & Sign-In With Solana (SIWS) verification
+- [`jupiter-kotlin`](https://github.com/solanachetis/jupiter-kotlin) — Typed Kotlin client for Jupiter APIs with MWA signing bridge
+- [`skr-kotlin`](https://github.com/solanachetis/skr-kotlin) — Read-only `.skr` Seeker domain resolver
+- [`codama-kotlin`](https://github.com/solanachetis/codama-kotlin) & [`codama-kotlin-gradle-plugin`](https://github.com/solanachetis/codama-kotlin-gradle-plugin) — Codama-to-Kotlin client generator
+- [`seeker-preflight`](https://github.com/solanachetis/seeker-preflight) — Pre-submission CLI & GitHub Action for the Solana dApp Store
