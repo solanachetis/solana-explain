@@ -322,7 +322,7 @@ Then:
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except the parsers generated from the descriptions of other projects: see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
