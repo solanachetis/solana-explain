@@ -443,6 +443,24 @@ class ExplainGateTest {
     }
 
     @Test
+    fun `a signature of another size is not called missing, and the transaction may have been sent`() = runTest {
+        suspend fun cause(vararg signatures: ByteArray): String? {
+            val failed = assertIs<SendOutcome.Failed>(send(signatures = arrayOf(*signatures)))
+            assertTrue(failed.mayHaveBeenSent)
+            return failed.cause?.message
+        }
+        // 2420 bytes: ML-DSA-44, a post-quantum signature
+        for (size in listOf(1, 63, 65, 2420)) {
+            assertEquals(
+                "The wallet returned a signature of $size bytes, not 64: it cannot be looked up.",
+                cause(ByteArray(size)),
+            )
+        }
+        assertEquals("The wallet returned no signature.", cause())
+        assertEquals("The wallet returned no signature.", cause(ByteArray(0)))
+    }
+
+    @Test
     fun `the wallet account can be any of the authorized ones`() = runTest {
         assertIs<SendOutcome.Sent>(send(accounts = authorized(OTHER, WALLET)))
     }

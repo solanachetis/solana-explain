@@ -62,6 +62,11 @@ internal const val HAND_OVER_LIMIT_MILLIS = 240_000L
 /** How long the adapter may take to close once the wallet has answered: the time it means to allow itself. */
 internal const val CLOSING_LIMIT_MILLIS = 10_000L
 
+/**
+ * An Ed25519 signature, the only kind the network accepts today and the only one that can be looked up on the chain. The
+ * other kinds proposed are larger, and the first signature may then not identify the transaction anymore:
+ * https://github.com/solana-foundation/solana-improvement-documents/blob/main/proposals/0759-typed-transaction-signers.md
+ */
 private const val SIGNATURE_BYTES = 64
 
 /** An [ExplainGateHost] on screen: [owner] is its activity, [language] the one its texts are in. */
@@ -317,6 +322,15 @@ private fun signsAsExplained(transaction: ByteArray, wallet: SolanaPublicKey, ac
     return explained.isNotEmpty() && signers.none { signer -> others.any { it.contentEquals(signer.bytes) } }
 }
 
+/** Why the answer of the wallet cannot be looked up on the chain, when [signature] is not one of [SIGNATURE_BYTES]. */
+private fun unusable(signature: ByteArray?) = IllegalStateException(
+    if (signature == null || signature.isEmpty()) {
+        "The wallet returned no signature."
+    } else {
+        "The wallet returned a signature of ${signature.size} bytes, not $SIGNATURE_BYTES: it cannot be looked up."
+    },
+)
+
 /**
  * Has the wallet sign and send [transaction], if it authorizes [wallet] and no other account that has to sign it:
  * see [signsAsExplained]. [transact] is the adapter's.
@@ -347,8 +361,7 @@ internal suspend fun sendThroughWallet(
                     if (signature?.size == SIGNATURE_BYTES) {
                         SendOutcome.Sent(Base58.encode(signature))
                     } else {
-                        val none = IllegalStateException("The wallet returned no signature.")
-                        SendOutcome.Failed(none, mayHaveBeenSent = true)
+                        SendOutcome.Failed(unusable(signature), mayHaveBeenSent = true)
                     }
                 }
                 answer.complete(outcome)
